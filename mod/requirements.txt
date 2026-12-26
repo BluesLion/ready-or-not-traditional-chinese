@@ -1,0 +1,6 @@
+pyooz
+opencc
+jieba
+numpy
+Pillow
+fonttools

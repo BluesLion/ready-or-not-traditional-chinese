@@ -1,0 +1,83 @@
+12 Gauge|12號口徑
+14.5 Barrel|14.5吋槍管
+14.5 Barrel Suppressed|14.5吋消音槍管
+Bag Raskin's M1A rifle as evidence.|將拉斯金的M1A步槍裝袋作為證物。
+BU Ironsight|BU機械瞄具
+Flip-Up Ironsight|Flip-Up機械瞄具
+Candid Photo|抓拍照片
+CEO|執行長
+Conference Room|會議室
+Meeting/Conference Room|會議室
+Cycle Colours|切換顏色
+DRAG TO ROTATE|拖曳旋轉
+DEV|開發
+Distribution Centar|配送中心
+ERT Carbon helmet|ERT碳纖維頭盔
+Gate|大門
+John Doe|無名氏
+Meth Dishes|冰毒盤
+Moral Officer|士氣警員
+No Primary|無主武器
+No Muzzle|無槍口裝置
+No File|無檔案
+Note from School Counselor Re: Jayden Fletcher|學校輔導老師的筆記，關於傑登·佛萊契
+RESTART NOW|立即重新啟動
+RESTART LATER|稍後重新啟動
+Restart|重新播放
+Report Downed Officer|回報倒地警員
+Reported Downed Officers|已回報倒地警員
+Incapacitated Veteran|喪失行動能力的退伍軍人
+Reported Incapacitated Veteran|已回報喪失行動能力的退伍軍人
+Rosters|名冊
+S590 Breach|S590破門型
+Security Guard|保全人員
+Selected Column:|已選擇欄：
+Selected Row:|已選擇列：
+Shader Compilation|著色器編譯
+Server Sale|伺服器出售
+Stat Name|數據名稱
+Stuffed Toy|填充玩偶
+Sudden Death!|驟死賽！
+TECH ART IS COOL|技術美術超酷
+Takeaway window|外帶窗口
+VOIDED|已作廢
+Wet Market|傳統市場
+Workshop|維修工坊
+Secure Tommy Ma|確保湯米·馬安全
+Escort Tommy Ma|護送湯米·馬
+Locate and Secure Tommy Ma|找到湯米·馬並確保其安全
+Console Variables|主控台變數
+Shipping|發行
+annhilated|殲滅了
+banged up|打殘了
+blasted|轟掉了
+blew out|轟飛了
+blitzed|突襲了
+captured|擒獲了
+creamed|痛宰了
+cremated|火化了
+deconsecrated|褻瀆了
+dropped|幹掉了
+embarrassed|羞辱了
+ended|終結了
+flushed|沖掉了
+fragged|擊殺了
+made an example of|殺雞儆猴了
+murdered|謀殺了
+neutralized|制服了
+packed up|打包了
+popped a cap in|賞了顆子彈給
+ran up on|衝向了
+redacted|抹除了
+smacked up|痛毆了
+steamrolled|輾壓了
+sunk|擊沉了
+totalled|徹底擊毀了
+uninstalled|解除安裝了
+untied|鬆綁了
+pts|分
+Cannot <red>Kick</> with <red>Broken Legs</>|<red>斷腿</>時無法<red>踹門</>
+Cannot <red>Kick</> with <red>{0}</>|<red>{0}</>時無法<red>踹門</>
+{0}: generate around {1}|{0}：圍繞{1}生成
+Career Stats|生涯數據
+Compare Stats|比較數據

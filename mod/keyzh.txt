@@ -1,0 +1,68 @@
+Apostrophe|單引號鍵「'」
+Asterix|星號鍵「*」
+Backslash|反斜線鍵「\」
+BackSpace|退格鍵
+CapsLockShort|大寫鎖定鍵
+CapsLock|大寫鎖定鍵
+Caret|插入符號「^」
+Colon|冒號鍵「:」
+Comma|逗號鍵「,」
+DeleteShort|刪除鍵
+Delete|刪除鍵
+Dollar|錢字號「$」
+Enter|Enter鍵
+Equals|等號鍵「=」
+EscapeShort|Esc鍵
+Escape|Esc鍵
+Exclamation|驚嘆號「!」
+ForwardDelete|Fn+刪除鍵
+Hyphen|減號鍵「-」
+InsertShort|插入鍵
+Insert|插入鍵
+LeftBracket|左方括號「[」
+RightBracket|右方括號「]」
+LeftParantheses|左括號「(」
+RightParantheses|右括號「)」
+NumLock|數字鎖定鍵
+PageDown|向下翻頁鍵
+PageUp|向上翻頁鍵
+PageDownShort|向下翻頁鍵
+PageUpShort|向上翻頁鍵
+Pause|暫停鍵
+Period|句點鍵「.」
+Quote|雙引號「"」
+ScrollLock|捲動鎖定鍵
+Semicolon|分號鍵「;」
+Slash|斜線鍵「/」
+Underscore|底線「_」
+Home|Home鍵
+Up|方向鍵上
+Down|方向鍵下
+Left|方向鍵左
+Right|方向鍵右
+SpaceBar|空白鍵
+SpaceBarShort|空白鍵
+MouseScrollUp|滑鼠滾輪向上
+MouseScrollDown|滑鼠滾輪向下
+ThumbMouseButton|滑鼠側鍵 1
+ThumbMouseButton2|滑鼠側鍵 2
+XBoxOne_Gamepad_FaceButton_Left|控制器 X
+Multiply|數字鍵盤 *
+Add|數字鍵盤 +
+Subtract|數字鍵盤 -
+Decimal|數字鍵盤 .
+Divide|數字鍵盤 /
+NumPadZero|數字鍵盤 0
+NumPadOne|數字鍵盤 1
+NumPadTwo|數字鍵盤 2
+NumPadThree|數字鍵盤 3
+NumPadFour|數字鍵盤 4
+NumPadFive|數字鍵盤 5
+NumPadSix|數字鍵盤 6
+NumPadSeven|數字鍵盤 7
+NumPadEight|數字鍵盤 8
+NumPadNine|數字鍵盤 9
+Gamepad_FaceButton_Bottom|控制器 下方按鈕
+Gamepad_FaceButton_Left|控制器 左方按鈕
+Gamepad_FaceButton_Right|控制器 右方按鈕
+Gamepad_FaceButton_Top|控制器 上方按鈕

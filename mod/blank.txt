@@ -1,0 +1,50 @@
+cops|條子！
+pained yell|（痛苦大叫）
+go|快走！
+don't hit the hardware|別打到設備！
+gurgles|（嚥氣聲）
+screams|（尖叫）
+do it|動手啊！
+in here|在這裡！
+got his ass|幹掉他了！
+you motherfucker|你他媽的！
+can't give up|不能放棄。
+don't move|不許動！
+bitch|賤人！
+oh|噢……
+got some hallways|有幾條走廊。
+more than one hallway|不只一條走廊。
+multiple hallways|有多條走廊。
+gun|有槍！
+look out|小心！
+on it|馬上辦。
+got none left|沒有了。
+escorting suspect|正在押送嫌犯。
+got some openings|有幾處開口。
+can't get there|到不了那裡。
+some shit out of a nightmare|簡直像惡夢裡的場面！
+all good here|這裡一切正常。
+disarmed|已解除。
+copy|收到。
+got it|明白。
+looks wired|看起來接了線。
+wanding|用鏡槍檢查。
+safe won't go off|安全了，不會引爆。
+good to go|可以了。
+pepper|胡椒噴霧！
+we got a hallway up ahead|前方有走廊。
+i'll get the bed|我來搜床。
+bang out|扔出閃光彈！
+flash|扔閃光彈！
+banging|扔閃光彈。
+gonna bang it|我要扔閃光彈了。
+popping stinger|扔刺痛彈！
+won't be able to get there|我沒辦法過去。
+zipped up|已上束帶。
+got one down here|這裡有一人倒地。
+one down here|這裡有一人倒地。
+body on my position|我這裡有具屍體。
+breaching|正在破門！
+breaching now|現在破門！
+blowing the door|轟開這扇門！
+TOC to Element. Negotiations have failed with the active shooter. Make entry and clear the area.|TOC呼叫小隊，與持槍歹徒談判破裂。進入現場並清除該區域的威脅。

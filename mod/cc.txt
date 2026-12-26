@@ -1,0 +1,27 @@
+Alabama|阿拉巴馬
+Atlas|阿特拉斯
+Banks|班克斯
+Box|博克斯
+Coughlin|考夫林
+Cruze|克魯茲
+Davenport|達文波特
+Echo (Banks)|回聲（班克斯）
+Echo (Robicheaux)|回聲（羅比肖）
+Echo (Spenser)|回聲（史賓瑟）
+Eli|伊萊
+Gerard|傑拉德
+Gideon|吉迪恩
+Gurney|葛尼
+Hammer|漢默
+Hillerman|希勒曼
+Judge|判官
+King|金
+McBain|麥克班恩
+Monaghan|莫納漢
+Navarre|納瓦爾
+Prescott|普雷斯考特
+Reacher|李奇
+Robicheaux|羅比肖
+Spenser|史賓瑟
+Swan|史旺
+Temple|坦普爾

@@ -1,0 +1,358 @@
+## Station_Screen_Distpatch_*,T_DLC01_stationscreen_0[167]_B
+=CLEAR|清除|al=c
+=Display # 1|顯示 1|al=c
+=Display # 2|顯示 2|al=c
+=Message # 1|訊息 1
+=Display # 1 Message # 1|顯示 1　訊息 1
+=Status Monitor|狀態監控|al=c
+=Map|地圖|al=c
+=UNIT:|單位：
+=EVENT:|事件：
+=CALL TYPE:|案件類型：
+=LOCATION:|地點：
+=DETAILS:|詳情：
+=PREV|上一頁|al=c
+=NEXT|下一頁|al=c
+=INEXT|下一頁|al=c
+=OPEN|開啟|al=c
+=ADMIN|管理|al=c
+=SAVE|儲存|al=c
+=QRY|查詢|al=c
+=POLICE|警察|al=c
+=SHERIFF|警長|al=c
+=SHERIY|警長|al=c
+=FIRE|消防|al=c
+=DISP|派遣|al=c
+=CMDL|指令|al=c
+=ENR|出勤|al=c
+=ARV|抵達|al=c
+=CLR|結案|al=c
+=VEHS|車輛|al=c
+=MISC|其他|al=c
+=MISC\F|其他|al=c
+=CLR /VEHS|結案　車輛|al=c
+=ALL|全部|al=c
+=FREE|待命|al=c
+=ASSIGNABLES|可派遣|al=c
+=PAGING|呼叫|al=c
+=NO MESSAGES|沒有訊息|al=c
+=DISPATCH:|勤務中心：
+=CALLER:|報案人：
+=DIGITAL DISPATCH|數位派遣|al=c
+=911, WHAT IS YOUR EMERGENCY?|911，請問有什麼緊急狀況？
+## Station_Screen_Distpatch_1
+2|數位派遣 － 05/27/22 16:47:09|al=c
+## Station_Screen_Distpatch_2
+2|數位派遣 － 05/27/22 16:47:13|al=c
+7|案件類型：2441 － 妨害安寧
+9|克里斯特景觀街513號
+10|克里斯特513號
+12-16,41|一名男子在便利商店旁的停車場毆打自己。店員說他原本坐在路邊，接著一拳打在自己臉上。不確定現場有沒有其他人或武器。|al=l
+## Station_Screen_Distpatch_3
+2|數位派遣 － 05/27/22 16:37:24|al=c
+7|案件類型：1003 － 搶劫
+9|勞路9649號
+10|勞路9649號
+12-13|十一名男嫌犯從賭場搶走數百萬美元。
+14-16|老闆說嫌犯騙他把錢交出來。
+17-18|不清楚嫌犯有沒有武器。
+## Station_Screen_Distpatch_4
+3|通話紀錄 － 05/27/22 16:47:13|al=c
+7-10|呃，有人一拳打在自己臉上，我不太確定，他可能嗑了什麼。可以派人來嗎？|px=.8
+12|好的，緊急狀況的地址是？
+14|呃，克里斯特景觀街513號。他剛剛──
+16|謝謝。你現在有危險嗎？
+18|沒有、沒有，我在店裡。
+## Station_Screen_Distpatch_5
+3|通話紀錄 － 05/27/22 16:37:24|al=c
+7-8|喂？拜託救救我。有人闖進我家，他、他、他們正在拿我的東西。
+10|你待的地方安全嗎？
+12-13|我躲在衣櫃裡，可是他們越來越近了，拜託救救我
+15,40|好的，我需要一些資訊才能幫你。緊急狀況的地址是？
+## Station_Screen_Distpatch_7
+3|通話紀錄 － 05/27/22 16:32:47|al=c
+7|嗨，大家好！
+9|不好意思，你說什麼？
+11|我想把我的蛋蛋泡進去！
+13|感謝你的來電，再見。
+## T_DLC01_stationscreen_01_B
+6|我覺得家裡除了我還有別人。
+8|好的，女士，請保持冷靜。你的地址是？
+10|東泰森街211號。我覺得他有槍。
+12-13|女士，警察已經在路上了。你有辦法離開房子嗎？
+15|我可以試試窗戶。
+33|可派遣|al=c
+34|呼叫|al=c
+35|沒有訊息|al=c
+## T_DLC01_stationscreen_06_B
+7|你們找到我兒子了嗎？
+9-10|抱歉，先生，如果不是緊急報案，請你先掛斷。
+12-13|這就是緊急狀況。暴風雨過後他就失蹤了。
+15-16|我了解，先生。你有打電話問過醫院嗎？
+18|我到處都問過了
+## T_DLC01_stationscreen_07_B
+1|顯示 1　訊息 1
+6,8|有一群小孩正闖進我鄰居家。
+10|好的，請問你鄰居的地址是？
+12|等一下，呃，新卡尤街289號
+14-15|好的，先生，警察已經在路上了。可以描述那些小孩的樣子嗎？
+16,18|他們穿著連帽上衣，看起來有一個黑人小孩和一個白人小孩，總共四個。我看一下
+## Station_Screen_Complaint_*,T_DLC01_stationscreen_04_B,T_DLC02_station_Screen02_B,T_StationDLC4_MonitorScreen02_B
+=+ New Complaint|＋ 新增投訴
+=Section 1: Complainant Use|第1部分：投訴人填寫
+=Complainant Details|投訴人資料
+=Name:|姓名：
+=Address:|地址：
+=County:|郡：
+=Post Code:|郵遞區號：
+=Telephone No:|電話：
+=E-mail:|電子郵件：
+=Case Reference No:|案件編號：
+=Case Reference No|案件編號：
+=Nature of Complaint:|投訴內容：
+## Station_Screen_Complaint_1
+1|投訴 #175…　　投訴 #169…　　投訴 #172…　　投訴 #176…
+## Station_Screen_Complaint_2
+1|投訴 #175…　　投訴 #169…　　投訴 #172…　　投訴 #176…
+5|梅根·強森
+7|洛斯蘇諾斯市中心
+17-19|報案人表示，皮包被一名蒙面人偷走。案發時她離當地一家俱樂部幾個街區。嫌犯從俱樂部跑走，身穿藍色牛仔褲、黑色連帽上衣，戴著滑雪面罩。
+## Station_Screen_Complaint_3
+1|投訴 #175…　　投訴 #169…　　投訴 #172…　　投訴 #176…
+5|蘭德爾·博加特
+7|聖烏列爾公寓
+9|聖烏列爾
+18-20|報案人抱怨公寓社區不分日夜都有巨大噪音，就算不是每天，一週也有好幾次。報案人多次和住戶溝通，希望達成共識，但對方都不理會。
+## T_DLC01_stationscreen_04_B
+0|投訴 #175…　　投訴 #169…　　投訴 #172…　　投訴 #176…
+5|匿名
+7|公園路932號
+15|下週二在公園路932號有一場大型毒品交易，時間是
+## T_DLC02_station_Screen02_B
+0|投訴 #175…　　投訴 #169…　　投訴 #172…　　投訴 #176…
+5|查爾斯·拉森
+7|楓木巷
+14|楓木巷
+16-18|通報河濱公園發生騷亂，兩人受傷，其中一人傷勢嚴重。有人看到嫌犯徒步逃離現場，身穿深色連帽上衣和牛仔褲。沒有車輛資訊。
+## Station_Screen_Amber_1
+0|安珀警報|al=c
+1|姓名：
+2|亞曼達·K·勞許
+3|失蹤日期：2021/9/3
+4|失蹤時年齡：12
+5|目前年齡：
+7|性別：
+8|女
+9|種族：
+10|西班牙裔
+11|髮色：
+12|棕色
+13|眼睛：
+14|棕色
+15|身高：145公分
+16|體重：39公斤
+## Station_Screen_Amber_2
+0|安珀警報|al=c
+=Rose C. Ward|蘿絲·C·沃德
+=Donald D. Arthur|唐納德·D·亞瑟
+=Amanda K. Roush|亞曼達·K·勞許
+=Sonia D. Martinez|索妮亞·D·馬丁尼茲
+## Station_Screen_Map_2
+0|LSPD各分區宣誓警員人數|al=c
+2|分區標示
+3|分區
+127|總計
+## Station_Progressionscreen_*,T_Dispatch_Screen_Post_Port
+=BREAKING NEWS|突發新聞
+=BREAKING|突發
+=NEWS|新聞
+=REMEMBERING MUDASIR VARMA|悼念穆達西爾·瓦爾馬
+=HUNDREDS OF PROTESTERS IN LOS SUENOS|洛斯蘇諾斯數百人上街抗議
+=HOMELESSNESS ACROSS LOS SUENOS DISTRICTS STILL RISING|洛斯蘇諾斯各區遊民持續增加
+=HOVELESSNESS ACROSS LOS SUENOS DISTRICTS STILL RISING|洛斯蘇諾斯各區遊民持續增加
+=ESCALATINS HCMELESSNESS FUELS ALARMINS INCREASEINOSUGABUSE|遊民增加，藥物濫用也急遽上升
+=ESCAATINGHOMBLESSNESSRIELSALABMINGINCREASEINDRUGAGUSE|遊民增加，藥物濫用也急遽上升
+=ESCAUATING HOMBLESSNESS RVELS ALABMING INCREASEINDRUGAGUSE|遊民增加，藥物濫用也急遽上升
+=STREETS ROAR WITH PROTEST AGAINST DEBANCO|民眾上街怒吼，抗議德班科
+=CHILD TALENT AGENCY RAIDED|童星經紀公司遭警方搜索
+=LOS SUENOS POSTAL SERVICE IN TROUBLE|洛斯蘇諾斯郵政惹上麻煩
+=GUNMEN AT COASTAL GROVE HOSPITAL|槍手闖入海岸林醫院
+=ACTIVE|槍手|al=c
+=ALERT|警報|al=c
+=STORM|暴風|al=c
+=EVENINGNEWS|晚間新聞
+=EVEMINGNEVS|晚間新聞
+=EVENNGMENS|晚間新聞
+=EVEMNG NEWS|晚間新聞
+=24/7 NEWS|全天新聞
+=2A/TNEWS|全天新聞
+=2A/THEWS|全天新聞
+=24/TMEWS|全天新聞
+=Z4/THEWS|全天新聞
+=LS FLASH|LS快報
+=LSRLASH|LS快報
+=LSALASH|LS快報
+=ILLEGAL GUNS IMPORTED WA LOS SUENOS POSTAL SERMICE|非法槍枝經洛斯蘇諾斯郵政走私入境
+=The Left Behind: How heres becorme|被遺棄者：英雄如何
+=The Left Behind: How herces become|被遺棄者：英雄如何
+=terrorists in a day|一天之內變成恐怖分子
+=DEBANCO|德班科|w=Hand al=c
+=RUINS|毀人|w=Hand al=c
+=LIVES|一生|w=Hand al=c
+=YOU DONT|你們|w=Hand al=c
+=CARE|根本|w=Hand al=c
+=RBOUT|不在乎|w=Hand al=c
+=US|我們|w=Hand al=c
+=SENATOR|參議員|w=Hand al=c
+=FREMONT|佛里蒙特|w=Hand al=c
+=NO!|反對！|w=Hand
+=ANTi-VETS|反退伍軍人|w=Hand
+=Bill|法案|w=Hand
+=Bitl|法案|w=Hand
+=KILLER|殺手|w=Hand al=c
+=KTLER|殺手|w=Hand al=c
+=BE VETERAN|退伍軍人|w=Hand al=r
+=BEI VETERAN|退伍軍人|w=Hand al=r
+=LOS SUENOS|洛斯蘇諾斯
+=LOS SUENDS|洛斯蘇諾斯
+=LOS SLENOS|洛斯蘇諾斯
+## Station_Progressionscreen_Agency_B
+1|警方在公園路213號破獲洛斯洛科斯據點
+2|4U加油站經理遇襲身亡
+10|LSPD與SWAT聯合行動
+## Station_Progressionscreen_Beachfront_B
+11|獵頭網資料中心突襲行動，查獲大量非法內容
+13|數百名洛斯蘇諾斯市民上街抗議
+15|清潔隊長期罷工，洛斯蘇諾斯陷入困境
+17|「獵頭網」資料儲存設施查獲兒童色情內容
+19|數十名弱勢孩童遭到操縱與剝削
+## Station_Progressionscreen_Club_B
+1|霓虹俱樂部發生持槍歹徒事件
+2|佛里蒙特參議員家人平安
+4|SWAT與LSPD出動，立即處置
+5|家人曾遭攻擊參議員的同一批人挾持
+10|夜店槍擊案，約60人死亡
+11|洛斯蘇諾斯「霓虹」俱樂部內有多名槍手
+13|霓虹俱樂部遇襲
+14|SWAT與LSPD小隊已到場，追捕攻擊者
+## Station_Progressionscreen_Coyote_B
+1|遭逮捕|al=c
+6|阿莫斯·沃爾在自宅遭逮捕
+7|洛斯蘇諾斯郵政惹上麻煩
+16|瓦特社區學院槍擊案罹難者悼念活動
+19|獵頭網伺服器查獲兒童色情內容，與阿莫斯·沃爾的製作公司有關
+21|罹難者親友齊聚，悼念校園槍擊案的死者
+## Station_Progressionscreen_Farm_B
+0|洛斯蘇諾斯陷入危機　直播
+3|貧窮加劇，洛斯蘇諾斯攻擊事件增加
+6|車行突襲行動中，查獲來自川谷海岸豪宅的幽靈槍
+7|洛斯蘇諾斯碼頭遊樂園持續關閉
+9|孩子賣槍籌措母親醫藥費
+10|因衛生因素，罷工結束前不開放
+11|凱薩車行是走私武器的掩護，部分武器由陳氏兄弟製造
+12|又一個令人心碎的故事：窮困把孩子逼成罪犯
+## Station_Progressionscreen_Farm_F
+0,27|直播|al=c
+2|未經證實消息
+3|USIA逮捕恐怖組織成員
+4|全市暴動持續，國民警衛隊出動
+6|當局尚未公布身分
+7|調查進行中
+8|更多消息待公布
+9|洛杉磯
+10|晚間8:14
+11|哈莉特·昆特茲法官|al=c
+12|文森特·埃切維里亞市長|al=c
+13|安德魯·惠特菲爾德州長|al=c
+17|科爾多瓦大廈：真相究竟是什麼？
+19|－最終傷亡報告尚未公布
+20|－LSPD高層讚揚LSPD的D排
+21,24|「史無前例」的暗殺，堪稱「美國史上策劃最周密的政治攻擊」
+25|－化學物質圍堵行動持續進行
+26,29|－聯邦當局正在追捕這個恐怖組織
+28|能源危機爆發，輪流停電將持續
+30|太平洋時間 晚間6:58
+31|供電仍嚴重不足，官員呼籲節約用電
+32|加州洛斯蘇諾斯
+33|持續報導：LSNEWS.COM
+## Station_Progressionscreen_Hospital_B
+0|「很可能是同一批人」LSPD局長表示
+3|海岸林醫院發生持槍歹徒事件
+5|LSPD懷疑與近日俱樂部攻擊案有關
+6|海岸林醫院急診室－監視器|e=no
+10|海岸林醫院發生大規模槍擊
+11|倖存者將影片上傳社群媒體
+16|當局認為是攻擊霓虹俱樂部的同一批人
+18|企圖救出在醫院受警方看管的首領
+## Station_Progressionscreen_Penthouse_B
+2|退伍軍人團體聲稱對佛里蒙特參議員遇襲案負責
+4-5|佛里蒙特參議員\遭人謀殺未遂
+6|他正被送往醫院
+7-8|LSPD與SWAT已到場\追捕槍手
+17|SWAT行動進行中
+20|警方：布里薩灣槍擊案多人傷亡
+23|佛里蒙特參議員受傷，正送往醫院。
+## Station_Progressionscreen_Post_Hospital_B
+1|海岸林醫院槍擊案罹難者悼念活動
+2|海岸林醫院遇襲後，洛斯蘇諾斯沉浸在哀傷中
+7|海岸林醫院大規模槍擊案，造成多人傷亡
+10|死傷者包括醫護人員和病患。槍手原本是來救出同夥，卻沒有就此罷手。
+11|海岸林醫院槍手屬於恐怖組織
+13|該組織名為「隻手」，曾宣稱犯下霓虹俱樂部攻擊案
+14|醫院槍擊案是為了報復首領卡達瑪被捕
+## Station_Progressionscreen_Ridgeline_B
+0|七日天氣預報|al=c
+2|週二　週三　週四|al=c
+5|週五|al=c
+3|週六|al=c
+4|週日|al=c
+6|週一|al=c
+8|槍手在警局外殺害五名警員
+16|LSPD仍在追查東馬卡德警局攻擊案的嫌犯
+20|嫌犯：杰拉德·史考特，55歲|al=c
+25|前USIA探員|al=c
+26|持有武器，極度危險|al=c
+28|五名警察在東馬卡德警局外遇害
+29|嫌犯放火燒警車，等警員出來後開槍
+30|多個分局收到蓖麻毒素散布裝置
+31|毒物沒有造成傷亡
+32|LSPD懷疑寄件人就是攻擊東馬卡德警局的人
+## Station_Progressionscreen_Sins_B
+2|洛斯蘇諾斯今日天氣
+3|退伍軍人團體聲稱對佛里蒙特參議員遇襲案負責
+6|今天|al=c
+8|早上6點|al=c
+9|早上9點|al=c
+10|中午|al=c
+11|下午4點|al=c
+12|晚上6點|al=c
+13|風速：|al=c
+28|佛里蒙特參議員家人陷入危險
+30|SWAT在克萊門特飯店展開行動
+33|觀看直播
+## Station_Progressionscreen_Streamer_B
+8|4U加油站經理遇襲身亡
+9|數百名洛斯蘇諾斯市民上街抗議
+11|清潔隊長期罷工，洛斯蘇諾斯陷入困境
+14|冰毒毒蟲持槍搶劫第五街4U加油站
+18|一人死亡、多人受傷。嫌犯已遭逮捕，沒有證據顯示是預謀犯案。
+## Station_Progressionscreen_Valley_B
+0-1|洛斯蘇諾斯\郵政
+3|獵頭網資料中心突襲行動，查獲大量非法內容
+12|USIA探員利用職務，透過郵政設施替洛斯洛科斯處理並寄送非法武器
+13|德班科陷入危機，大批司機罷工
+## T_Dispatch_Screen_Post_Port
+0|海岸林醫院急診室－監視器
+2|颶風安東尼奧侵襲霍坎港
+3|「隻手」涉嫌攻擊霓虹俱樂部與海岸林醫院
+4|他們攻擊醫院，是為了救出霓虹俱樂部槍擊案後受傷被捕的首領卡達瑪。
+5|攻擊造成多名醫護人員與病患傷亡。
+6|追蹤
+7|五級颶風登陸
+10|霍坎港地下拍賣場遭警方突襲
+11|安東尼奧
+13|預計出現嚴重水災
+14|該拍賣網路以線上競標方式販賣非法帶進國內的女孩
+15|預報
+18|霍坎港人口販運網路遭瓦解
+19|LSPD與USIA聯合行動，查出一個把外國女孩賣給富人的網路

@@ -1,0 +1,21 @@
+## T_Dlc02_Board_derocha2_T
+@74|大袋子裡\在搬什麼？|w=Hand
+@75|跟幫派\槍戰\有關？|w=Hand
+@79|兩天前\最後通報\在塞貢多|w=Hand
+@76|奧斯卡\在市中心\被通報|w=Hand
+@77|買來的船\可能載\毒品|w=Hand
+@78|下落\不明|w=Hand
+@83|七號碼頭|w=Hand
+## T_Dlc02_Board_island_B,T_Station_Evidence_MLO
+@36|前實驗室助理打破沉默，談USIA實驗計畫|w=SBold
+@38|是誰一直留下這些？|w=Hand
+@97|瑪麗波莎\代表什麼？|w=Hand
+## T_Dlc02_Board_island_pirates_B w=Hand
+@28|也可能是新的組織，或是受雇行動。
+## T_Station_Evidence_Debanco w=SBold
+@6|德班科瀕臨破產，買家紛紛退縮
+@5|債務暴增，民眾信任崩盤
+@13|買家興趣盡失，德班科縮減營運求生存
+## T_Station_Evidence_Rioters w=SBold
+102|警探|w=Bold
+103|蘿雪兒·斯佩林斯|w=Bold

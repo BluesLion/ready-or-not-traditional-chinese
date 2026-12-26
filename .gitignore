@@ -1,0 +1,12 @@
+# 遊戲檔案與產出
+*.pak
+*.exe
+*.pkl
+__pycache__/
+mod/tcache/
+mod/chars.txt
+# 遊戲原圖與辨識暫存，不公開
+texture-tools/all/
+texture-tools/roc/
+texture-tools/zh/
+texture-tools/words.txt

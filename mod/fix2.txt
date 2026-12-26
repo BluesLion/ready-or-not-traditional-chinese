@@ -1,0 +1,460 @@
+door cs and clear|破門，用催淚瓦斯清除威脅。
+door flash and clear|破門，用閃光彈清除威脅。
+door jam here|門楔放這裡。
+drop a gun|把槍放下！
+drop a light|扔一根螢光棒。
+drugs secure|毒品已收取。
+drugs here|這裡有毒品。
+drive spotted|發現陷阱。
+downed officer enroute to hospital in fairtocritical condition|倒地警員正送往醫院，情況介於穩定至危急之間。
+eerie|真陰森。
+engaging less lethal|使用非致命武力交戰。
+engaging lethal|使用致命武力交戰。
+engaging with less lethal|使用非致命武力交戰。
+engaging with lethal|使用致命武力交戰。
+engaging with nonlethal|使用非致命武力交戰。
+entry denied|進不去。
+entry team what the hell are you doing we have the sky covered|突入組，你們到底在幹什麼？空中是我們的人！
+equipping multitool|正在裝備多功能工具。
+escalation is the point we built the fire now walk into it but you've hated the flames felt them upon your flesh|激化事態正是目的。是我們點燃了這把火，現在走進去吧。你曾厭惡火焰……曾感受過皮肉的灼燒。
+everything's good to go|一切就緒。
+everything's gonna be ok|會沒事的。
+excellent work entry team report to center for debrief|非常好，突入組。回中心做任務報告。
+excuse me but you're in my spot|抱歉，你站到我的位置了。
+eyes high would have to be a sniper|注意高處，肯定有狙擊手。
+eyes on the opening|盯著開口。
+fall in|集合。
+fall in double column|集合，雙縱隊。
+fall in behind me double column|在我後方集合，雙縱隊。
+fall in single file|集合，單縱隊。
+falling behind me|到我後面。
+falling in|集合。
+flashbang free|閃光彈投出！
+flashbang him|用閃光彈對付他。
+gas grenade free|瓦斯彈投出！
+gasfree|瓦斯彈投出！
+forensics notified substance will be collected shortly|已通知鑑識組，可疑物質將很快收取。
+fuck we have a victim down|操，有受害者倒地！
+get down i don't wanna see hands|趴下！我要看到你的手！
+get down i wanna see hands|趴下！我要看到你的手！
+get down|趴下！
+get down slowly|慢慢趴下！
+get on the ground now|立刻趴到地上！
+get rid of it|處理掉。
+get rid of the trap|處理掉那個陷阱。
+get the jam|把門楔拿好。
+getting compliance|正在要求對方配合。
+go after|去追！
+go dynamic|動態突入。
+go again|再來一次！
+go loud|強攻。
+go go go|快，快，快！
+go go go go|快，快，快，快！
+go go go go go|快，快，快！
+good now its time for some deployment practice grab a few flashbangs from the table go ahead and throw them through the open windows if you need more they are in the case to your left|很好，該練習投擲了。從桌上拿幾顆閃光彈，從打開的窗戶丟進去。不夠的話，左邊的箱子裡還有。
+good real estate|這塊地段真不錯。
+good to go|可以出發了。
+got a good feeling on the door|我覺得這扇門沒問題。
+got a gut feeling on the door|我對這扇門有預感。
+got an opening here|這裡有個開口。
+got an opening up ahead|前方有個開口。
+got another open threshold|又有個敞開的門口。
+got that piece backed|槍已裝袋。
+got that piece bagged|槍已裝袋。
+got you six|我掩護你後方。
+got your six|我掩護你後方。
+grab the deployable|把部署物拿回來。
+grab the wedge|把門楔收回來。
+grab that jam|把門楔拿回來。
+guy went all out|這人真是下足了本錢。
+guy went all out think he'll win father of the year|這人真是下足了本錢，你覺得他能拿年度最佳父親嗎？
+guy's ready for world war iii|這傢伙是準備好打第三次世界大戰了。
+hallway right in front|正前方是走廊。
+hands up|舉起雙手！
+hands up don't move|舉起雙手，不准動！
+hands up high|雙手舉高！
+hang out|閃光彈離手。
+has to be a manager's office somewhere|這裡一定有間經理辦公室。
+head on a swivel there's all kinds of shit flying everywhere|隨時注意四周，到處都有東西亂飛！
+heads up|注意！
+helicopter approaching your location stay ready|直升機正在接近你們的位置，做好準備。
+helicopter disengaging youre on your own from here|直升機正在脫離，接下來就靠你們自己了。
+here i thought we were getting ripped off having to pay for the vending machine at the station|我還以為警局的販賣機要付錢就夠坑了。
+here's on the bomb squad|在拆彈小組待了好幾年。
+here's the wand|鏡槍來了。
+hey don't point the finger at us|嘿，別怪到我們頭上。
+hey you're a senior officer|嘿，你是資深警員。
+hey you're senior officer|嘿，你是資深警員。
+hey you're the senior officer|嘿，你才是資深警員。
+holding|待命中。
+hope they made it|希望他們逃出去了。
+host up and cover the area|警戒，掩護這個區域。
+how does it even stay afloat|這東西到底是怎麼浮起來的？
+how'd you even know about that|你怎麼會知道那種事？
+i can see multiple civilians|發現多名平民！
+i can't jam it|沒辦法放門楔。
+i got a door cam|我有鏡槍。
+i got door cam|我有鏡槍。
+i got an officer down in need of tabs right now|我這裡有警員倒地，急需戰術急救人員！
+i got lethal|我用致命武器！
+i got two juan's got a gun|發現兩人，其中一人有槍。
+i got you don't worry|有我在，別擔心。
+i have to do this|我必須這麼做。
+i heard the staff were stealing packages surprise is still running|聽說這裡的員工會偷包裹，居然還沒倒閉。
+i know about this company not many facilities left|我知道這家公司，剩下的據點不多了。
+i ought to get myself one of these next pay|下次發薪我也要買一個。
+i told you|我告訴過你了。
+i wonder people's medical bills are so high|難怪大家的醫藥費那麼高。
+i'll beg|我來裝袋。
+i'll block it|我來把門堵住。
+i'll get 'em ready|我去把他們準備好。
+i'll safe it|我來收好它。
+i'll shut it|我來關門。
+i'm hit|我中槍了！
+i'm good if you are|你好了我就好了。
+i've been on some benders in my day this guy's given up|我以前也喝得爛醉過，但這傢伙是徹底放棄人生了。
+i've been out some benders in my day this guy's giving up|我以前也喝得爛醉過，但這傢伙是徹底放棄人生了。
+i've got lethal cover|我用致命武器掩護。
+in hindsight we should have guessed sooner that they would have tried underground|事後想想，我們早該猜到他們會從地下下手。
+in hindsight we should have guessed sooner that they would try underground|事後想想，我們早該猜到他們會從地下下手。
+injury mercytwo of many small cruelties you've perfected|傷害，仁慈……你磨練到爐火純青的無數小殘酷，這就是其中兩種。
+is this supposed to be me|這是在演我嗎？
+is so to make a good report|這應該能寫出一篇精彩的報告。
+it's critical you follow your objectives entry team oversight cites excessive collateral and procedural lapses|突入組，務必完成目標。監管單位指出附帶損害過多，且程序有疏失。
+it's fuckin' wired|媽的，這裡有絆線。
+it's fucking wired|媽的，這裡有絆線。
+it's wired|有絆線。
+it's wired looks like a trap|有絆線，像是陷阱。
+it's off|已經拿掉了。
+it's safe now boss|老大，現在安全了。
+i've wedged the door|門楔已放好。
+jam it|放門楔。
+jamming|放置門楔。
+jammed it|門楔放好了。
+jam that door|用門楔堵住那扇門。
+jam the door|用門楔堵住門。
+keep quiet|安靜。
+keep your hands behind your back do not move|手放在背後，不准動。
+keeping six|掩護後方。
+kent the door is locked|見鬼，門鎖上了。
+krakke khemlight|螢光棒離手。
+kick the door clear with flash|踹開門，用閃光彈清除威脅。
+launcher and clear follow my lead|用發射器清除威脅，跟我行動。
+less lethal guys|弟兄們，用非致命武力。
+lethal lethal|致命武力，致命武力！
+let's clear over here boss|老大，我們來清理這邊。
+let's do this|上吧。
+let's get this prepped|把這個準備好。
+let's go unannounced|別打草驚蛇，直接進去。
+let's go unnanounced|別打草驚蛇，直接進去。
+let's not bite off more than we can chew|別逞強，量力而為。
+let's check the security office|去保全室看看。
+library in a hotel waste of literature|飯店裡的圖書館？真是糟蹋了好書。
+like they're trying to keep up with border patrol|看來他們一直在掌握邊境巡邏隊的動向。
+think they're trying to keep up with border patrol|看來他們想掌握邊境巡邏隊的動向。
+light stick out|螢光棒離手。
+look at that you've got loretta franklin a classic never goes out of style|你看，那是艾瑞莎·弗蘭克林。經典永不過時。
+look at that you've got loretta franklin a classic never goes outta style|你看，那是艾瑞莎·弗蘭克林。經典永不過時。
+look away and don't move|看旁邊，不要動。
+looks like something out of a bad trip|看起來像嗑藥嗑壞時看到的幻覺。
+looks like they went this way|他們好像往這邊走了。
+looks like they left a calling card|看來他們留下了記號。
+looks like someone's being held against their will you're free to kill now|看來有人被挾持。你可以開殺了。
+looks run down|看起來很破舊。
+looks wired|看起來有絆線。
+looks like it's wired|看起來有絆線。
+lspd|LSPD！
+lspd don't move|LSPD，不准動！
+lspd get down|LSPD，趴下！
+luca did so much for us the fundraisers the community events for so many shit my kids are friends with her kidswhat the fuck's going on here|露西亞為我們做了那麼多，募款、社區活動……幫了好多人。靠，我的孩子跟她的孩子還是朋友……這到底是怎麼回事？
+mind telling us what you're trying to achieve here|能說說你到底想幹什麼嗎？
+mirror for contacts|用鏡槍搜尋目標。
+mirror for traps|用鏡槍檢查陷阱。
+mission failed entry team head home|任務失敗，突入組，回來吧。
+move|快走！
+move and clear|前進並清除威脅。
+move any day guys|快走啊，要等到什麼時候！
+move in and clear it|突入並清除威脅。
+move over there|移到那邊。
+movin' and clear|前進，清除威脅。
+moving clear|前進，清除威脅。
+moving in to handcuff|上前上銬。
+need to get into position|我得先就位。
+negative lost visual on the target reengaging search|否，跟丟目標了，正在重新搜索！
+negative no stingers on hand|否，手邊沒有刺痛彈。
+negative got no gas|否，沒有瓦斯了。
+negative on firing at the helicopter you're hitting your own|不要向直升機開火！你們打的是自己人！
+negative on the flash bangs|否，沒有閃光彈了。
+negative on the flashbangs|否，沒有閃光彈了。
+negative on the shotgun|否，沒有霰彈槍。
+negative breaching gun is out of commission|否，破門槍不能用了。
+negative breaching gun out of commission|否，破門槍不能用了。
+negative sir breaching gun is out of commission|否，長官，破門槍不能用了。
+negative we're out of chemlights|否，螢光棒用完了。
+negative we're out of explosives|否，炸藥用完了。
+negative we're all out of chem lights sir|否，長官，螢光棒用完了。
+negative|不行。
+nice trigger discipline|扳機紀律不錯嘛。
+no dice on the door|門打不開。
+no fucking way|他媽的不會吧！
+no hard feelings just doing her job|別介意，只是公事公辦。
+no rounds|沒有彈藥了。
+no we won't be fisa out|不，我們不會。FISA通話完畢。
+not gonna happen|不可能。
+not happening|不行。
+not much security can do|保全也無能為力。
+not worth the stress trust me|不值得這麼緊張，相信我。
+not with the stress trust me|不值得這麼緊張，相信我。
+not long the protocol limit is short might only buy you two minutes three at most make it count your mission objective is now updated secure the detonator and dis|時間不多，協定的時限很短，最多只能替你們爭取兩三分鐘。好好把握。任務目標已更新：控制引爆器並解……
+officer down notify trailers|警員倒地，通知跟進組！
+officer is down we need backup|警員倒地，我們需要支援！
+of course it has to be some psycho in the woods|當然又是哪個躲在樹林裡的神經病。
+of course it has to rain|當然非得下雨不可。
+oh you don't want to fuck with meth man|噢，冰毒這東西千萬碰不得，兄弟。
+you don't wanna fuck with meth man|冰毒這東西千萬碰不得，兄弟。
+on me|向我集合。
+on me wedge pattern|向我集合，楔形隊形。
+on me file formation|向我集合，縱隊。
+on me single file|向我集合，單縱隊。
+on my go thunder and clear|等我指令，強攻並清除威脅。
+on my six|在我後方。
+one cuffed compliant|一人已上銬，很配合。
+one in custody|已拘捕一人。
+one of our own is doa he's not breathing|我們有一個人不行了，他沒有呼吸。
+one contact looks like they're armed|發現一人，看起來有武器。
+open and clear|開門並清除威脅。
+open bang and clear|開門，投擲閃光彈，清除威脅。
+open clear with flashbangs|開門，用閃光彈清除威脅。
+open door clear with stingers|開門，用刺痛彈清除威脅。
+open deploy stingers and clear|開門，投擲刺痛彈並清除威脅。
+open deploy cs and clear it|開門，投擲催淚瓦斯並清除威脅。
+open for business|開張囉。
+open it use stingers to clear|開門，用刺痛彈清除威脅。
+open the door and clear with cs|開門，用催淚瓦斯清除威脅。
+open the door clear it|開門，清除威脅。
+open use gas and clear|開門，用瓦斯清除威脅。
+opening and clearing|正在開門並清除威脅。
+opening on the left|左邊有個開口。
+opening on the right|右邊有個開口。
+order chaos two words for the same dance you keep performing for us|秩序、混沌，說的都是你不斷為我們跳的同一支舞。
+order chaos  two words for the same dance you keep performing for us|秩序、混沌，說的都是你不斷為我們跳的同一支舞。
+over there|在那邊。
+pained yell|（痛苦大叫）
+peace bagged and held for evidence sir|長官，槍枝已裝袋，留作證物。
+people snap when all other options are lost listen for it|人走投無路的時候就會失控，仔細聽。
+pick up that deployable|把部署物撿起來。
+pick up that device|撿起那個裝置。
+pie|切角。
+pie it|切角檢查。
+pie the door|對門切角檢查。
+play stupid games win stupid prizes|自作孽，不可活。
+police don't move|警察！不准動！
+police hands up|警察！舉起雙手！
+poor dog|可憐的狗。
+poor kid probably never hears the end of it|可憐的孩子，大概天天被念個沒完。
+probably wired out of the wazoo|大概到處都是絆線。
+probably wired up the wazoo|大概到處都是絆線。
+probably wired up to wazoo|大概到處都是絆線。
+pull the lock use the grenade launcher and clear|把鎖轟開，使用榴彈發射器並清除威脅。
+pursuing target|正在追擊目標！
+put a charge on the door then clear with cs|在門上安裝炸藥，然後用催淚瓦斯清除威脅。
+put your hands where i can see them|把手放在我看得到的地方！
+putting handcuffs on you|我要給你上銬了。
+ram gas and clear|撞門，投擲瓦斯，清除威脅。
+ram it gas the room and clear|撞門，朝房內投擲瓦斯並清除威脅。
+ram that door and toss in a stinger|撞開那扇門，扔刺痛彈進去。
+ram the door bang the room|撞開門，朝房內扔閃光彈。
+ram the door throw sting grenades|撞開門，投擲刺痛彈。
+ready compliant|就緒，很配合。
+ready for breach|準備破門。
+ready for court|準備上法院吧。
+ready now it's a party|準備好了，好戲開始。
+restrained targets|已控制的目標
+restraining|正在控制。
+right with you|我就在你旁邊。
+roger falling back|收到，正在後撤。
+roger that trailers incoming proceed with caution|收到，跟進組即將進場，請謹慎前進。
+roger that d' platoon command may be able to scramble the signal remotely without disrupting the safe' signal protocol can you extract anything we can use|收到，D小隊。指揮中心或許能遠端干擾訊號，又不影響「安全」訊號協定。你們能擷取到任何可用的資料嗎？
+safe that weapon|把那把武器收好。
+safety procedure|這是安全程序。
+secured|已控制。
+secure that evidence|把那份證物收好。
+secure the gun|把那把槍收好。
+securing|正在收取。
+security is serious wanding everyone|保全真嚴格，每個人都要掃描。
+see to the door and clear|C2炸門，清除威脅。
+see to the door see us in clear|C2炸門，投擲催淚瓦斯並清除威脅。
+setting c2|正在安裝C2。
+shit fuck|靠！操！
+she's probably rigged|這裡大概有機關。
+shit's probably rigged|這裡大概有機關。
+shoot the lock then clear|把鎖打掉，然後清除威脅。
+shooter on you engage the target on command threat|射手，看你的了。聽到口令就射擊目標。「發現威脅！」
+shotgun bang and clear|霰彈槍破門，投擲閃光彈並清除威脅。
+shut up and don't move|閉嘴，不准動。
+shutting it|正在關門。
+sir you're in my spot|長官，你站到我的位置了。
+situation is defused with that said there are no words for the display put on by this team today absolutely abysmal|局勢已化解……話雖如此，你們今天的表現我真不知道該怎麼形容。慘不忍睹。
+skylight|天窗
+some shit straight out of a nightmare|簡直是噩夢裡才會出現的東西。
+something fishy going on here come on that was good|這裡有點腥味（可疑）……拜託，這笑話不錯吧。
+something fishy going on here oh come on that was good|這裡有點腥味（可疑）……喔拜託，這笑話不錯吧。
+sorry can't take any chances|抱歉，不能冒任何風險。
+stack up|門邊列隊。
+stacking up|正在列隊。
+stand down|停手！
+stand down we can't afford mistakes like that|停手！我們承擔不起那種失誤！
+standing down|解除待命。
+stay on me|跟緊我。
+stay on the ground do not get up|待在地上，不准起來。
+stay quiet and stay still|保持安靜，不要動。
+stay still don't try and break the cuffs|別動，別想掙脫手銬。
+stay still and don't move|待在原地，不要動。
+still think there's no such thing as monsters|你還覺得世上沒有怪物嗎？
+stinger out|刺痛彈離手。
+stop shooting at us weve got your back dont make us pull out|別再朝我們開槍了！我們是來支援的，別逼我們撤離！
+survives the hurricane only to be fucked up by these assholes|撐過了颶風，結果被這幫混蛋給毀了。
+suspect alive but in bad shape|嫌犯還活著，但情況危急。
+suspect doa|嫌犯已當場死亡。
+suspect down|嫌犯倒地！
+suspect down requesting tems|嫌犯倒地，請求戰術急救人員介入。
+suspect good to go|嫌犯可以出發了。
+suspect in custody|嫌犯已被拘留。
+suspect in custody ready for transport|嫌犯已被拘留，可以轉送。
+suspect in sight|發現嫌犯。
+suspect is down but breathing he's stable and he's ready for evac|嫌犯倒地，但還有呼吸。情況穩定，可以撤離了。
+suspect is out for the count|嫌犯已經不省人事。
+suspect no longer a problem|嫌犯不再是問題了。
+suspect is secured|嫌犯已控制。
+suspect ready|嫌犯就緒。
+suspect secure|嫌犯已控制。
+suspect secure ready for pickup|嫌犯已控制，可以帶走。
+suspect secured|嫌犯已控制。
+suspect standing by for transport|嫌犯等待轉送。
+suspect standing by for transportation|嫌犯等待轉送。
+taking you down|正在破門。
+take it easy we're getting you out|放輕鬆，我們會帶你出去。
+take out that door and clear the room|把那扇門破開，清理房間。
+talk about setting the mood|還真會營造氣氛。
+test that lockout|試試那個鎖。
+test that lock out|試試那個鎖。
+thank god they managed to get the kids out|謝天謝地，他們把孩子們救出去了。
+the civilian has expired repeat civilian is doa|平民已經死亡。重複，平民已當場死亡。
+the crowd's mixed|人群成分混雜。
+the suspect has expired|嫌犯已死亡。
+the suspect secured|嫌犯已控制。
+the suits were onto something|那些穿西裝的好像查到了什麼。
+the media's gunna have a field day with today's performance mission complete make sure you cover your faces on the ride home|媒體看到今天的表現可要樂翻了。任務完成。回程記得把臉遮好。
+the gun sides with who's behind it judge whose side are you really on we have a hostage let's see if we can find out|槍站在持槍者那一邊，判官。你到底站在誰那邊？我們有人質，來看看答案吧。
+these are staying on so don't ask|手銬會一直戴著，不用問了。
+these have to stay on|這個得一直戴著。
+these stay on|這個得一直戴著。
+there's enough red tape as is control yourselves|要跑的文書流程已經夠多了，克制一點！
+they fuckin' wired it|媽的，他們拉了絆線。
+they fucking wired it|媽的，他們拉了絆線。
+they had a clear shot at 'em|他們的射擊視野毫無遮蔽。
+they were setting up in here|他們在這裡布置過。
+they're using a boat to move people through|他們正在用船偷運人口。
+think i'm in the wrong career boys|兄弟們，我好像入錯行了。
+think any of the employees are dirty|你們覺得員工裡有人不乾淨嗎？
+think any of these employees are dirty|你們覺得員工裡有人不乾淨嗎？
+think something else caused that you are the cause you're our instrument our will made flesh|以為是別的原因？原因就是你。你是我們的工具，我們意志的化身。
+this is for your own safety|這是為了你自己的安全。
+this is part of the process|這是流程的一部分。
+this is part of the process we have to restrain everyone|這是流程的一部分，我們必須控制所有人。
+this is procedure|這是標準程序。
+this is a procedure|這是標準程序。
+this is protocol|這是規定。
+this is fisa stand down and shut that door entry team we're sending a unit to secure the container and it's contents|這裡是FISA。突入組，停手，把門關上。我們會派人接管那個貨櫃和裡面的東西。
+this feels strange being on a platform out in the ocean like this|待在這種海上平台，感覺真怪。
+this place has to be heritage listed right|這地方應該是列管古蹟吧？
+threat neutralized|威脅已壓制。
+thunder on my move|看我動作，強攻。
+to think i go crazy sometimes|有時我還以為自己夠瘋了。
+to watch the watchers|監視那些監視者。
+to playing stinger|投擲刺痛彈。
+toc copies all|指揮中心收到。
+toc we've got some documents here|指揮中心，這裡有一些文件。
+we've got some documents here|這裡有一些文件。
+trust me it's the smart thing to do|相信我，這是明智的選擇。
+uh negative we're out of chem lights|呃，不行，螢光棒用完了。
+unarmed contact|發現無武裝目標。
+unlock it|把鎖打開。
+use a shotgun on the door then clear with bangs|用霰彈槍破門，然後用閃光彈清除威脅。
+use flashbangs|使用閃光彈。
+use the door jamb|使用門楔。
+use your tools on that lock|用你的工具開那個鎖。
+used to be a paramedic before this|我以前是急救人員。
+you should be a paramedic before this|我以前是急救人員。
+we didn't bring the miracle|我們沒帶鏡槍。
+we got drugs here|這裡有毒品。
+we have a victim down|有受害者倒地。
+we have a casualty here|這裡有傷亡。
+we have a use of force model for a reason|武力使用準則不是訂好看的！
+we just scraped by on that one guys we can't make today's performance an everyday thing mission complete|各位，這次只是勉強過關。今天這種表現不能變成常態。任務完成。
+we should be good with just gear|光靠裝備應該就夠了。
+we will use lethal force|我們會使用致命武力！
+we're awaiting orders|我們正在等待命令。
+we're not going down with this sinking ship we're here to stem the tide|我們不會跟著這艘破船一起沉沒。我們是來力挽狂瀾的。
+we're not gunna hurt you|我們不會傷害你的。
+we're police try and stay calm|我們是警察，請保持冷靜。
+we're with the police|我們是警察。
+we've got an officer down|我們有警員倒地。
+we've got a suspect here ready for trailers|這裡有一名嫌犯，等待跟進組。
+we've got a dead civilian here notify trailers civilian is doa|這裡有平民死亡。通知跟進組，平民已當場死亡。
+wedge out|門楔放好了。
+wedge pattern go|楔形隊形，快。
+wedge is good to go|門楔就緒。
+well i'll be damned|哇，真沒想到。
+well i'll be damned looks like one of the workers was helping the upf|真沒想到，看來有個工人在幫UPF。
+what did you think was gonna happen|不然你以為會怎樣？
+what do you think domestic|你怎麼看？家暴？
+what if the old codger's right|萬一那老頭說對了呢？
+whew cold as fuck in here man|呼！這裡他媽冷死人了，兄弟！
+who else is with you|還有誰跟你一起？
+who's got it|誰來處理？
+wired looks like a trap|有絆線，看起來是陷阱。
+watch it wired|小心，有絆線。
+watch it wired watch it|小心，有絆線。小心。
+we got something here wired|這裡有東西，有絆線。
+that's fuckin' wired|媽的，有絆線。
+that's fucking wired|媽的，有絆線。
+shit it's wired|媽的，有絆線。
+watch her fire|注意射擊！
+watch your fire|注意射擊！
+watch your fire watch your fire|注意射擊！注意射擊！
+watch your fucking fire|他媽的注意射擊！
+watch the opening|盯著開口。
+weapon is down|武器已放下。
+wounded civilians stable and prep for evac|受傷平民情況穩定，準備撤離。
+wounded civilians stable and prepped for evac|受傷平民情況穩定，準備撤離。
+wonder if the whole family's being threatened|不知道是不是全家都受到威脅。
+wonder if the girl knows or even the wife for that matter|不知道那女孩知不知情，甚至他老婆知不知情。
+you brought this on yourself|這是你自找的。
+you can't talk entropy into silence try to stop us while we hold a life in our possession|你無法勸熵安靜下來。我們手上握著一條人命，試著阻止我們吧。
+you don't fuck with a pissed off vet that's for sure|惹火退伍老兵絕對沒好下場。
+you get to slide over|你得往旁邊挪一下。
+you have the right to remain silent|你有權保持沉默。
+you have the right to remain silent anything you do or say can be used against you in a court of law|你有權保持沉默。你所說的話和所做的事，都可能在法庭上成為對你不利的證據。
+you have the right to remain silent anything you say or do can be used against you in a court of law|你有權保持沉默。你所說的話和所做的事，都可能在法庭上成為對你不利的證據。
+you have the right to remain silent anything you say can and will be used against you in a court of law|你有權保持沉默。你所說的一切，都將在法庭上成為對你不利的證據。
+you hurt anywhere|你有哪裡受傷嗎？
+you see any more of them|你還有看到他們其他人嗎？
+you know what man you are lucky that this didn't end worse|說真的，老兄，沒有更慘算你走運。
+you performed your duties to the absolute bare minimum today report to debrief that's a wrap|你們今天只做到最低限度的本分。回來做任務報告，收隊。
+you call it neutralised we call it ordained passage|你稱之為制服，我們稱之為命定的歸途。
+you're being detained you can't talk your way out of it|你被拘留了，說什麼都沒用。
+you're gonna be ok|你會沒事的。
+you're gonna be okay|你會沒事的。
+you're in my spot|你站到我的位置了。
+you're in safe hands|你現在很安全。
+you're now part of the cuff club|歡迎加入手銬俱樂部。
+you're ok|你沒事的。
+you're safe now|你現在安全了。
+you're under arrest do not move|你被逮捕了，不要動。
+you're welcome to stay on the range as long as you'd like when you're ready to move on head for the bearcat that will take you to the station|你想在靶場待多久都可以。準備好了就去搭BearCat裝甲車，它會載你去警局。
+you've failed your objective collect what you can report to toc for debrief|目標失敗。盡量收集能收集的，回指揮中心做任務報告。
+you failed your objective collect what you can report to toc for debrief|目標失敗。盡量收集能收集的，回指揮中心做任務報告。
+your actions have consequences|你要為自己的行為負責。
+year in the bomb squad|在拆彈小組待了好幾年。
+zipped up|已上銬。

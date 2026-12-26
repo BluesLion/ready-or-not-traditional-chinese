@@ -1,0 +1,83 @@
+TOC|指揮中心
+Eli|伊萊
+Judge|判官
+King|金
+Prescott|普雷斯考特
+Swan|史旺
+Alabama|阿拉巴馬
+Chief Alvarez|阿瓦雷茲局長
+Officer Balbuena|巴爾布埃納警員
+Coast Petty|C.O.A.S.T.士官
+Detective Da Rocha|達·羅查警探
+Detective Jacobs|雅各布斯警探
+Quartermaster Michaels|軍需官麥可斯
+Detective Ramirez|拉米瑞茲警探
+Rangemaster Ace|靶場主管艾斯
+Detective Reed|瑞德警探
+Detective Spellings|史佩林斯警探
+Quartermaster Vuley|軍需官武利
+Officer Alati|阿拉蒂警員
+Officer Amanov|阿曼諾夫警員
+Officer Barry|貝瑞警員
+Officer Beaman|比曼警員
+Officer Bertrand|伯特蘭警員
+Officer Bradford|布萊德福警員
+Officer Burridge|伯里奇警員
+Officer Cameron|卡麥隆警員
+Officer Cariaga|卡里亞加警員
+Officer David|大衛警員
+Officer Danieli|丹尼利警員
+Officer Diehl|迪爾警員
+Officer Dumitriu|杜米特留警員
+Officer El Saleh|薩利赫警員
+Officer Gerapic|格拉皮奇警員
+Officer Gorman|高曼警員
+Officer Hamilton|漢米爾頓警員
+Officer Johansson|喬韓森警員
+Officer Karlson|卡爾森警員
+Officer Kozlowski|柯茲洛斯基警員
+Officer Krok|克羅克警員
+Officer Maddocks|馬多克斯警員
+Officer Martin-Smith|馬丁-史密斯警員
+Officer McCormick|麥考密克警員
+Officer Mijalkovski|米亞科夫斯基警員
+Officer Nathan|納森警員
+Officer Opfer|奧普弗警員
+Officer Post|波斯特警員
+Officer Prescott|普雷斯考特警員
+Officer Rank|蘭克警員
+Officer Ranson|蘭森警員
+Officer Rodriguez|羅德里格斯警員
+Officer Simpson|辛普森警員
+Detective Spillings|史匹林斯警探
+Officer Taylor|泰勒警員
+Officer Toliver|托利佛警員
+Officer Urquhart|厄克特警員
+Officer Van Empel|范恩佩爾警員
+Officer Welsch|威爾許警員
+Officer Yates|葉茨警員
+George Brixley|喬治·布里克斯利
+Anh Tran|陳英
+Crystal Leighton|克莉絲朵·雷頓
+Maria Lopez|瑪麗亞·羅培茲
+Michael Williams|麥可·威廉斯
+Amos Voll|阿莫斯·沃爾
+Man with Green Gloves|戴綠手套的男子
+Domestic Guard Company Commander|國民警衛隊連長
+Domestic Guard Captain|國民警衛隊上尉
+Domestic Guard Soldier|國民警衛隊士兵
+FISA Agent|FISA探員
+I'll shoot them!|我會開槍打死他們！
+Just try it!|你試試看！
+Drop your weapons or I'll kill them!|放下武器，不然我殺了他們！
+You want the guns? I need to see your money.|你要槍？先讓我看到錢。
+Listen, I got my orders. That's the price and it's fair.|聽著，我是奉命行事。就是這個價，很公道。
+Use bean bags!|用豆袋彈！
+Hit 'em with bean bags!|用豆袋彈打他們！
+Deploy bean bag!|發射豆袋彈！
+Get this shield out.|把盾牌拿出來。
+TOC, this is D-Platoon. We're eyes on the jammer. I'll patch the link through.|指揮中心，這裡是D小隊。我們看到干擾器了，我把連線接過去。
+Uh, copy that entry team. EMTs and trailers are-|呃，收到，突入組。急救組和跟進組正——
+Entry Team, you are cleared to proceed with the mission.|突入組，你們已獲准繼續執行任務。
+Roger that Entry Team. Secure the area and along with any evidence.|收到，突入組。控制區域，並收取所有證物。
+TOC and FISA to D-Platoon - Interference is getting stronger, you may be getting closer to the signal transmitter device. Securing it and establishing control is vital...|指揮中心和FISA呼叫D小隊——干擾正在增強，你們可能已接近訊號發射裝置。務必奪取並控制該裝置……
